@@ -1,0 +1,4 @@
+# Runtime dependencies
+PyQt5>=5.15.11,<6
+numpy>=1.24,<3
+Pillow>=10,<13
